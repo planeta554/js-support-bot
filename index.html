@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Чат-бот поддержки</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="chat-app">
+    <header class="chat-header">
+      <div class="bot-info">
+        <div class="bot-avatar">AI</div>
+        <div>
+          <h1 class="bot-title">Поддержка TechHelper</h1>
+          <span class="bot-status">В сети</span>
+        </div>
+      </div>
+      <button type="button" id="clear-btn" class="btn-clear" title="Очистить историю">
+        Очистить чат
+      </button>
+    </header>
+
+    <section id="chat-window" class="chat-window" aria-live="polite"></section>
+
+    <div id="typing-indicator" class="typing-indicator hidden">
+      <span>Бот печатает</span>
+      <span class="dots"></span>
+    </div>
+
+    <div id="error-banner" class="error-banner hidden"></div>
+
+    <form id="chat-form" class="chat-form" novalidate>
+      <input 
+        type="text" 
+        id="message-input" 
+        class="message-input" 
+        placeholder="Введите ваш вопрос..." 
+        autocomplete="off"
+        maxlength="300"
+      >
+      <button type="submit" id="send-btn" class="btn-send">Отправить</button>
+    </form>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
